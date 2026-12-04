@@ -79,3 +79,25 @@ Third-party components remain subject to their respective licenses.
 ---
 
 **Created for musicians, by a musician.**
+
+## 📸 Screenshots
+
+### Guitar Rack Studio
+Chromatic tuner and modular multi-effects rack.
+
+![Guitar Rack Studio](GuitarRack.png)
+
+### Guitar Looper
+Audio recording, waveform editing and loop playback.
+
+![Guitar Looper](GuitarLooper.png)
+
+### Chord Analyzer
+Automatic chord recognition and guitar chord diagrams.
+
+![Chord Analyzer](ChordAnalyzer.png)
+
+### Effect Library
+Customizable effects and metronome modules.
+
+![Effect Library](EffectLibrary.png)
